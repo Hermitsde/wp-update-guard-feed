@@ -1,6 +1,6 @@
 # Update Guard : flux de vulnérabilités
 
-Ce dépôt publie un flux **compact et signé** des vulnérabilités corrigeables de WordPress (extensions, thèmes, noyau), consommé par le mu-plugin [Update Guard](https://github.com/Hermitsde/wp-update-guard). Il est régénéré **chaque jour** (vers 5 h UTC) par une tâche GitHub Actions du dépôt Update Guard ; un commit n'est créé que si le contenu change.
+Ce dépôt publie un flux **compact et signé** des vulnérabilités corrigeables de WordPress (extensions, thèmes, noyau), consommé par le mu-plugin [Update Guard](https://github.com/Hermitsde/wp-update-guard). Il est régénéré **toutes les 4 heures environ** (six constructions par jour, de 1 h 17 à 21 h 17 UTC, avec le retard habituel de GitHub) par une tâche GitHub Actions du dépôt Update Guard, qui s'abstient de télécharger si une tentative ou une publication date de moins d'une heure ; un commit n'est créé que si le contenu change.
 
 Les données proviennent de **Wordfence Intelligence** (Defiant, Inc.), réutilisées selon leur licence : voir `LICENSE-wordfence.md`. Le flux ne contient ni titres ni descriptions, seulement ce qu'il faut pour décider d'une mise à jour.
 
